@@ -238,3 +238,7 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Benchmark external repos & local embeddings
+benchmark/external_repos/
+chroma_data/
