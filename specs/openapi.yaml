@@ -1,0 +1,39 @@
+openapi: 3.0.3
+info:
+  title: StackZen Service API
+  version: 1.0.0
+paths:
+  /api/v1/tokens:
+    post:
+      operationId: issue_token
+      parameters:
+        - name: user_id
+          in: query
+          required: true
+        - name: ttl_minutes
+          in: query
+          required: true
+  /api/v1/users/{id}:
+    get:
+      operationId: get_user
+      parameters:
+        - name: id
+          in: path
+          required: true
+  /api/v1/invoices:
+    post:
+      operationId: create_invoice
+      parameters:
+        - name: account_id
+          in: query
+          required: true
+        - name: currency
+          in: query
+          required: true
+  /api/v1/legacy/audit:
+    delete:
+      operationId: purge_audit_logs
+      parameters:
+        - name: days
+          in: query
+          required: true
