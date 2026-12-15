@@ -1,0 +1,3 @@
+{"id": "cb_1", "conflict_type": "parameter_drift", "claim_a": "POST /api/v1/tokens uses ttl_minutes", "claim_b": "issue_token uses ttl_seconds", "label": 1}
+{"id": "cb_2", "conflict_type": "endpoint_removed", "claim_a": "DELETE /api/v1/legacy/audit in OpenAPI spec", "claim_b": "route_absent_in_code_index", "label": 1}
+{"id": "cb_3", "conflict_type": "none", "claim_a": "GET /api/v1/users/{id} in OpenAPI spec", "claim_b": "get_user(id) in src/users.py", "label": 0}
