@@ -1,0 +1,129 @@
+{
+  "benchmark": "StackZenAI Curated Contradiction Benchmark",
+  "total_cases": 4,
+  "warning": "Only four cases are available. Results are preliminary and must not be treated as reliable model accuracy.",
+  "models": {
+    "tfidf": {
+      "threshold": 0.15,
+      "predictions": [
+        "CONTRADICTORY",
+        "CONTRADICTORY",
+        "CONTRADICTORY",
+        "NO_CONFLICT"
+      ],
+      "similarities": [
+        0.0,
+        0.13327473012700872,
+        0.06339311146312675,
+        0.0
+      ],
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "classification_report": {
+          "NO_CONFLICT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "CONTRADICTORY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          }
+        }
+      }
+    },
+    "nli": {
+      "model": "cross-encoder/nli-deberta-v3-base",
+      "predictions": [
+        "NO_CONFLICT",
+        "CONTRADICTORY",
+        "CONTRADICTORY",
+        "NO_CONFLICT"
+      ],
+      "contradiction_scores": [
+        0.0020385547541081905,
+        0.9455690383911133,
+        0.9973081350326538,
+        null
+      ],
+      "metrics": {
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1_score": 0.8,
+        "confusion_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "classification_report": {
+          "NO_CONFLICT": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "CONTRADICTORY": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+          },
+          "accuracy": 0.75,
+          "macro avg": {
+            "precision": 0.75,
+            "recall": 0.8333333333333333,
+            "f1-score": 0.7333333333333334,
+            "support": 4.0
+          },
+          "weighted avg": {
+            "precision": 0.875,
+            "recall": 0.75,
+            "f1-score": 0.7666666666666667,
+            "support": 4.0
+          }
+        }
+      }
+    }
+  },
+  "actual_labels": [
+    "CONTRADICTORY",
+    "CONTRADICTORY",
+    "CONTRADICTORY",
+    "NO_CONFLICT"
+  ]
+}
